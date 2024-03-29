@@ -3,7 +3,7 @@ It was started in 2021.
 
 Our story began at Sicily, a romantic island which lay in the middle of the Mediterranean Ocean.
 
-What a day! It was the time that the Sun gave away its power and heat to the world. Without no reservation, the Sun showed her beauty, making the taste of the island much more appealing.
+What a day! It was the time that the Sun gave away its power and heat to the world. Without no reservation, the Sun showed her beauty, making the scene of the island much more appealing.
 
 Watching around the sea, several boats were dancing to the wave, the breath of the Earth.
 
